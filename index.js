@@ -15,7 +15,7 @@ const server = http.createServer((req, res) => {
   const { method, url } = req;
 
   if (method === "POST" && url === "/users") {
-    handleAddNewUser(fs, res, usersFilePath);
+    handleAddNewUser(fs, res,req, usersFilePath);
   } else if (method === "GET" && url === "/users") {
     handleGetAllUsers(fs, res, usersFilePath);
   } else if (method === "GET" && url.startsWith("/users/")) {

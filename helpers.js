@@ -20,7 +20,7 @@ export function handleGetAllUsers(fs, res, usersFilePath) {
   });
 }
 
-export function handleAddNewUser(fs, res, usersFilePath) {
+export function handleAddNewUser(fs, res, req, usersFilePath) {
   let body = "";
 
   req.on("data", (chunk) => {
